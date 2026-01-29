@@ -3,7 +3,12 @@ import mongoose from 'mongoose';
 import cors from 'cors';
 import profilRoutes from './routes/profil.route.js';
 import amieRoutes from './routes/amie.route.js';
-import userRoutes from './routes/user.route.js';
+import publicationRoutes from './routes/publication.route.js';
+import photosRoutes from './routes/photos.route.js';
+import reelsRoutes from './routes/reels.route.js';
+
+
+
 
 
 
@@ -17,8 +22,9 @@ app.use(cors());
 // Routes
 app.use('/profil', profilRoutes);
 app.use('/amie', amieRoutes);
-app.use('/user', userRoutes);
-
+app.use('/publication', publicationRoutes);
+app.use('/photos', photosRoutes);
+app.use('/reels', reelsRoutes);
 
 
 
